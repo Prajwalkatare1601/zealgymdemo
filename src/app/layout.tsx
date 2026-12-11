@@ -76,24 +76,24 @@ const jetbrainsMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "GUHA FITNESS | Bengaluru — Train Hard. Stay Strong. Be Unstoppable.",
+  title: "ZEALGYM | Central Bengaluru — Your Goal. Our Guidance. Your Transformation.",
   description:
-    "GUHA FITNESS — Biggest 7,700 sq. ft. warehouse gym on Kanakapura Main Road, Talaghattapura, Bengaluru. Imported equipment, Hyrox, CrossFit, Strength & Personal Training.",
+    "ZEALGYM — 8,000 sq. ft. premium fitness studio in Central Bengaluru. Imported equipment, Hyrox, CrossFit, Strength & Conditioning, HIIT & Personal Training.",
   keywords: [
-    "GUHA FITNESS",
-    "Gym in Talaghattapura",
+    "ZEALGYM",
+    "Gym in Central Bengaluru",
     "Bengaluru fitness studio",
     "Strength training Bengaluru",
     "Personal training VISL Layout",
     "Weight loss and muscle building gym",
   ],
   openGraph: {
-    title: "GUHA FITNESS | Bengaluru — Built Not Born.",
+    title: "ZEALGYM | Central Bengaluru — Your Goal. Our Guidance. Your Transformation.",
     description:
-      "Your strength. Your journey. Your transformation. Visit GUHA FITNESS at Lake, 58/59, VISL Layout, Talaghattapura, Bengaluru.",
+      "Your Goal. Our Guidance. Your Transformation. Visit ZEALGYM at Demo Address, Central Bengaluru, Karnataka 560001.",
     type: "website",
     locale: "en_IN",
-    siteName: "GUHA FITNESS",
+    siteName: "ZEALGYM",
   },
 };
 

@@ -99,10 +99,10 @@ export default function AboutSection() {
         {/* Eyebrow */}
         <div className="about-reveal mb-8 flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-5">
           <p className="font-mono-tech text-xs tracking-[0.28em] text-accent uppercase">
-            02 / About Guha Fitness
+            02 / About ZealGym
           </p>
           <p className="font-mono-tech text-xs tracking-[0.22em] text-[#A0A0A0] uppercase">
-            Biggest Warehouse Gym · Kanakapura Main Road
+            Premium Fitness Studio · Central Bengaluru
           </p>
         </div>
 
@@ -123,9 +123,9 @@ export default function AboutSection() {
               <p>
                 Spanning{" "}
                 <strong className="font-semibold text-white">
-                  7,700 sq. ft.
+                  8,000 sq. ft.
                 </strong>{" "}
-                on Kanakapura Main Road in Talaghattapura,{" "}
+                in Central Bengaluru,{" "}
                 <strong className="font-semibold text-white">
                   {BUSINESS_INFO.name}
                 </strong>{" "}
@@ -150,7 +150,7 @@ export default function AboutSection() {
             <div className="about-reveal mt-12 border-t border-white/10 pt-8">
               <div className="mb-6 flex flex-wrap items-center justify-between gap-2">
                 <span className="font-mono-tech text-[0.7rem] tracking-[0.24em] text-white uppercase">
-                  The Guha Standard
+                  The ZealGym Standard
                 </span>
                 <span className="font-mono-tech text-[0.65rem] tracking-[0.16em] text-accent uppercase">
                   {BUSINESS_INFO.tagline}
@@ -220,7 +220,7 @@ export default function AboutSection() {
               />
               <div className="absolute inset-x-0 bottom-0 p-6">
                 <p className="font-mono-tech text-[0.68rem] tracking-[0.22em] text-accent uppercase">
-                  7,700 Sq. Ft. · Kanakapura Main Road
+                  8,000 Sq. Ft. · Central Bengaluru
                 </p>
                 <p className="mt-1 text-sm text-[#D4D4D4]">
                   {BUSINESS_INFO.quote}

@@ -64,10 +64,15 @@ export default function Navbar() {
 
   const handleMobileNavClick = (href: string) => {
     closeMobileMenu();
-    const target = document.querySelector(href);
-    if (target) {
-      target.scrollIntoView({ behavior: "smooth" });
+    if (href.startsWith("/#")) {
+      const hash = href.slice(1);
+      const target = document.querySelector(hash);
+      if (target) {
+        target.scrollIntoView({ behavior: "smooth" });
+        return;
+      }
     }
+    window.location.href = href;
   };
 
   return (
@@ -80,22 +85,21 @@ export default function Navbar() {
         }`}
       >
         <div className="mx-auto flex w-full max-w-[1440px] items-center justify-between px-5 sm:px-8 lg:px-12">
-          {/* Left: Official Barbell-G Mark + Wordmark */}
+          {/* Left: Official Z Mark + Wordmark */}
           <a
             href="#home"
-            aria-label="GUHA FITNESS — Back to top"
+            aria-label="ZEALGYM — Back to top"
             className="group inline-flex shrink-0 items-center gap-2.5 focus-visible:outline-2 sm:gap-3"
           >
-            <img
-              src="/images/guha-fitness-mark.svg"
-              alt=""
-              width={78}
-              height={30}
-              className="h-6 w-auto shrink-0 transition-transform duration-300 group-hover:scale-105 sm:h-8"
-            />
+            <span
+              aria-hidden="true"
+              className="flex h-8 w-8 shrink-0 items-center justify-center border border-accent/40 bg-[#080808] font-display text-xl font-extrabold leading-none text-accent transition-transform duration-300 group-hover:scale-105 sm:h-9 sm:w-9 sm:text-2xl"
+            >
+              Z
+            </span>
             <span className="flex flex-col leading-none">
               <span className="font-display whitespace-nowrap text-xl font-bold tracking-[0.06em] text-white sm:text-[1.7rem] sm:tracking-[0.08em]">
-                GUHA <span className="text-accent">FITNESS</span>
+                ZEAL<span className="text-accent">GYM</span>
               </span>
               <span className="font-mono-tech text-[0.55rem] tracking-[0.26em] text-[#A0A0A0] uppercase sm:text-[0.6rem] sm:tracking-[0.28em]">
                 Bengaluru
@@ -180,13 +184,12 @@ export default function Navbar() {
         <div className="flex h-full flex-col justify-between bg-[#080808] px-6 py-6 sm:px-10">
           {/* Top Bar */}
           <div className="flex items-center justify-between border-b border-white/10 pb-5">
-            <img
-              src="/images/guha-fitness-logo.svg"
-              alt="GUHA FITNESS"
-              width={180}
-              height={95}
-              className="h-12 w-auto"
-            />
+            <span
+              aria-hidden="true"
+              className="flex h-10 w-10 items-center justify-center border border-accent/40 bg-[#080808] font-display text-2xl font-extrabold leading-none text-accent"
+            >
+              Z
+            </span>
             <button
               type="button"
               autoFocus

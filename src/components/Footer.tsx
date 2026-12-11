@@ -11,17 +11,15 @@ export default function Footer() {
               {BUSINESS_INFO.tagline}
             </p>
             <p className="font-display text-[clamp(3.6rem,11vw,10.5rem)] font-extrabold leading-[0.82] tracking-[-0.03em] text-white uppercase">
-              GUHA <span className="text-accent">FITNESS</span>
+              ZEAL<span className="text-accent">GYM</span>
             </p>
           </div>
-          <img
-            src="/images/guha-fitness-logo.svg"
-            alt="GUHA FITNESS official emblem"
-            width={240}
-            height={127}
-            loading="lazy"
-            className="h-20 w-auto shrink-0 sm:h-24 lg:h-28"
-          />
+          <div
+            aria-label="ZEALGYM official emblem"
+            className="flex h-20 w-20 shrink-0 items-center justify-center border border-accent/40 bg-[#080808] font-display text-5xl font-extrabold leading-none text-accent sm:h-24 sm:w-24 sm:text-6xl lg:h-28 lg:w-28 lg:text-7xl"
+          >
+            Z
+          </div>
         </div>
 
         <div className="grid grid-cols-1 gap-10 py-12 md:grid-cols-12">

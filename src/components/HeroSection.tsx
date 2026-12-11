@@ -117,7 +117,7 @@ export default function HeroSection() {
     <section
       id="home"
       ref={sectionRef}
-      aria-label="GUHA FITNESS Hero"
+      aria-label="ZEALGYM Hero"
       className="relative flex min-h-[100svh] w-full items-end overflow-hidden bg-[#080808] lg:h-[100vh]"
     >
       {/* Full-Bleed Edge-to-Edge Background Video */}
@@ -170,7 +170,7 @@ export default function HeroSection() {
               className="inline-block h-[2px] w-8 bg-accent"
             />
             <p className="font-mono-tech text-[0.7rem] font-medium tracking-[0.32em] text-accent uppercase sm:text-xs">
-              GUHA FITNESS | BENGALURU
+              ZEALGYM | BENGALURU
             </p>
           </div>
 

@@ -99,14 +99,14 @@ export default function HorizontalGallery() {
             </h2>
           </div>
           <p className="font-mono-tech text-[0.7rem] tracking-[0.18em] text-[#A0A0A0] uppercase">
-            Placeholder photography — replace with actual GUHA FITNESS spaces
+            Placeholder photography — replace with actual ZEALGYM spaces
           </p>
         </div>
 
         {/* Horizontal Track: Pinned on lg+, Native Scroll-Snap Swipe on Mobile/Tablet */}
         <div
           role="region"
-          aria-label="Guha Fitness spaces gallery"
+          aria-label="ZealGym spaces gallery"
           tabIndex={0}
           className="overflow-x-auto px-5 pb-4 [scrollbar-width:none] snap-x snap-mandatory lg:overflow-visible lg:px-0 lg:pb-0"
         >

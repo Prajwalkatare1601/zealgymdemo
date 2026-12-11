@@ -138,7 +138,7 @@ export default function ContactSection() {
                     Studio Location Map
                   </span>
                   <p className="mt-3 text-sm font-semibold text-white">
-                    #58/59, VISL Layout, Talaghattapura, Kanakapura Main Road
+                    Demo Address, Central Bengaluru, Karnataka 560001
                   </p>
                   <p className="mt-1 text-xs text-[#A0A0A0]">
                     Bengaluru, Karnataka 560109, India
@@ -151,19 +151,19 @@ export default function ContactSection() {
 
               <div className="mt-6 overflow-hidden border border-white/10 bg-[#080808]">
                 <iframe
-                  src="https://maps.google.com/maps?q=12.8676586,77.5325683&z=17&output=embed"
+                  src="https://maps.google.com/maps?q=12.8736048,77.5405236&z=17&output=embed"
                   width="600"
                   height="300"
                   className="block h-[260px] w-full border-0 sm:h-[300px]"
                   loading="lazy"
                   allowFullScreen
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Guha Fitness Google Maps Location"
+                  title="ZealGym Google Maps Location"
                 />
               </div>
 
               <div className="mt-4 flex items-center justify-between border-t border-white/10 pt-4 text-xs text-[#A0A0A0]">
-                <p>VISL Layout · Kanakapura Main Road</p>
+                <p>Demo Address · Central Bengaluru</p>
                 <a
                   href={BUSINESS_INFO.googleMapsSearchUrl}
                   target="_blank"

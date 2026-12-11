@@ -79,11 +79,11 @@ export default function MembershipSection() {
 
           <div className="max-w-md">
             <p className="text-sm leading-relaxed text-[#A0A0A0] sm:text-base">
-              Train inside our 7,700 sq. ft. warehouse facility on Kanakapura
-              Main Road with imported equipment and expert trainer support.
+              Train inside our 8,000 sq. ft. premium fitness studio in Central
+              Bengaluru with imported equipment and expert trainer support.
             </p>
             <p className="font-mono-tech mt-3 inline-block border border-accent/45 bg-[#080808] px-3 py-1.5 text-[0.65rem] tracking-[0.16em] text-accent uppercase">
-              20% Off Annual Membership · First 100 Members · Till Jan 15th, 2027
+              Introductory Offer · First 100 Members · Limited Period
             </p>
           </div>
         </div>

@@ -323,7 +323,7 @@ export default function GiantTypographySection() {
     <section
       id="built-not-born"
       ref={sectionRef}
-      aria-label="Guha Fitness Philosophy — Built Not Born"
+      aria-label="ZealGym Philosophy — Built Not Born"
       className="relative h-[100svh] w-full overflow-hidden bg-[#080808] lg:h-screen"
     >
       <div
@@ -400,7 +400,7 @@ export default function GiantTypographySection() {
           className="pointer-events-none absolute inset-0 z-20 flex flex-col items-center justify-center px-6 text-center will-change-transform"
         >
           <p className="font-mono-tech mb-5 text-[0.68rem] tracking-[0.38em] text-accent uppercase sm:text-xs">
-            GUHA FITNESS MANIFESTO
+            ZEALGYM MANIFESTO
           </p>
           <p className="font-display max-w-5xl text-[clamp(2.85rem,7.5vw,7.4rem)] font-extrabold leading-[0.9] tracking-[-0.02em] text-white uppercase">
             GREATNESS IS EARNED.

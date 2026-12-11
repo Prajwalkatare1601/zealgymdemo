@@ -64,26 +64,24 @@ export interface PersonalTrainingTier {
 }
 
 export const BUSINESS_INFO = {
-  name: "GUHA FITNESS",
+  name: "ZEALGYM",
   city: "BENGALURU",
   tagline: "Your Goal. Our Guidance. Your Transformation.",
   quote:
     "Don’t just join a gym. Join a place where you train, transform and become stronger.",
   addressLines: [
-    "#58/59, VISL Layout, Talaghattapura,",
-    "Kanakapura Main Road,",
-    "Bengaluru, Karnataka 560109, India.",
+    "Demo Address, Central Bengaluru,",
+    "Karnataka 560001, India.",
   ],
-  fullAddress:
-    "#58/59, VISL Layout, Talaghattapura, Kanakapura Main Road, Bengaluru, Karnataka 560109",
+  fullAddress: "Demo Address, Central Bengaluru, Karnataka 560001",
   googleMapsSearchUrl:
-    "https://www.google.com/maps/search/?api=1&query=58+59+VISL+Layout+Talaghattapura+Kanakapura+Main+Road+Bengaluru+Karnataka+560109",
-  phoneDisplay: "+91 77605 33112",
-  phoneHref: "tel:+917760533112",
+    "https://www.google.com/maps/search/?api=1&query=Central+Bengaluru+Karnataka+560001",
+  phoneDisplay: "+91 90000 12345",
+  phoneHref: "tel:+919000012345",
   whatsappUrl:
-    "https://wa.me/917760533112?text=Hi%20GUHA%20FITNESS%2C%20I%20would%20like%20to%20enquire%20about%20memberships%20and%20visiting%20your%20Talaghattapura%20gym.",
-  instagramHandle: "@Guhafitness_Thalagattapura",
-  instagramUrl: "https://www.instagram.com/guhafitness_thalagattapura/",
+    "https://wa.me/919000012345?text=Hi%20ZEALGYM%2C%20I%20would%20like%20to%20enquire%20about%20memberships%20and%20visiting%20your%20Central%20Bengaluru%20studio.",
+  instagramHandle: "@peakform_fitness_demo",
+  instagramUrl: "https://www.instagram.com/peakform_fitness_demo/",
   timings: {
     weekdays: "Mon – Sat: 5:30 AM – 10:00 PM",
     sunday: "Sunday: 7:00 AM – 11:00 AM",
@@ -91,29 +89,30 @@ export const BUSINESS_INFO = {
 } as const;
 
 export const NAV_ITEMS: NavItem[] = [
-  { id: "home", label: "Home", href: "#home" },
-  { id: "about", label: "About", href: "#about" },
-  { id: "programs", label: "Programs", href: "#programs" },
-  { id: "trainers", label: "Trainers", href: "#trainers" },
-  { id: "memberships", label: "Memberships", href: "#memberships" },
-  { id: "contact", label: "Contact", href: "#contact" },
+  { id: "home", label: "Home", href: "/#home" },
+  { id: "about", label: "About", href: "/#about" },
+  { id: "programs", label: "Programs", href: "/#programs" },
+  { id: "trainers", label: "Trainers", href: "/#trainers" },
+  { id: "memberships", label: "Memberships", href: "/#memberships" },
+  { id: "contact", label: "Contact", href: "/#contact" },
+  { id: "register", label: "Register", href: "/register" },
 ];
 
 export const GYM_STATS: GymStat[] = [
   {
     id: "area",
-    targetNumber: 7700,
+    targetNumber: 8000,
     suffix: "",
-    label: "Sq. Ft. Warehouse Floor",
-    sublabel: "Biggest on Kanakapura Main Road",
+    label: "Sq. Ft. Spacious Training Area",
+    sublabel: "Premium Fitness Studio in Central Bengaluru",
     formatComma: true,
   },
   {
     id: "transformations",
-    targetNumber: 50,
+    targetNumber: 100,
     suffix: "+",
-    label: "Goal Transformations",
-    sublabel: "Achieved in just six months",
+    label: "Members Achieved Goals",
+    sublabel: "In just six months",
   },
   {
     id: "programs",
@@ -154,7 +153,7 @@ export const TRAINING_PROGRAMS: TrainingProgram[] = [
     title: "Hyrox & CrossFit",
     tagline: "Engine, Grit & Race Readiness",
     description:
-      "High-output Hyrox and CrossFit training across our 7,700 sq. ft. warehouse floor — combining functional sleds, ergs, and relentless conditioning.",
+      "High-output Hyrox and CrossFit training across our 8,000 sq. ft. training floor — combining functional sleds, ergs, and relentless conditioning.",
     focusAreas: ["Hyrox Conditioning", "CrossFit WODs", "Endurance Capacity"],
     image: "/images/program-weightloss.webp",
     imageAlt:
@@ -222,10 +221,10 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
   {
     id: "interior",
     index: "01",
-    label: "7,700 Sq. Ft. Warehouse",
-    zone: "Biggest Gym on Kanakapura Main Road",
+    label: "8,000 Sq. Ft. Studio",
+    zone: "Premium Fitness Studio in Central Bengaluru",
     caption:
-      "Placeholder photography — replace with actual GUHA FITNESS Talaghattapura warehouse floor shots.",
+      "Placeholder photography — replace with actual ZEALGYM Central Bengaluru training floor shots.",
     image: "/images/gallery-interior.webp",
     imageAlt:
       "Spacious dark concrete and steel gym interior with training rigs",
@@ -317,10 +316,10 @@ export const MEMBERSHIP_PLANS: MembershipPlan[] = [
     id: "monthly",
     tier: "Monthly",
     duration: "1 Month Access",
-    price: "₹2,999/-",
+    price: "₹3,499/-",
     billingNote: "Flexible month-to-month membership",
     benefits: [
-      "Full 7,700 sq. ft. warehouse floor access",
+      "Full 8,000 sq. ft. training floor access",
       "Imported equipment for every muscle group",
       "Expert trainer floor guidance",
       "No long-term lock-in commitment",
@@ -330,7 +329,7 @@ export const MEMBERSHIP_PLANS: MembershipPlan[] = [
     id: "quarterly",
     tier: "Quarterly",
     duration: "3 Months Access",
-    price: "₹6,999/-",
+    price: "₹7,999/-",
     billingNote: "90-day structured progression cycle",
     benefits: [
       "Full access to Strength, Hyrox & CrossFit zones",
@@ -343,7 +342,7 @@ export const MEMBERSHIP_PLANS: MembershipPlan[] = [
     id: "half-yearly",
     tier: "Half-Yearly",
     duration: "6 Months Access",
-    price: "₹8,999/-",
+    price: "₹9,999/-",
     billingNote: "Sustained 6-month transformation plan",
     benefits: [
       "All Quarterly privileges included",
@@ -356,17 +355,17 @@ export const MEMBERSHIP_PLANS: MembershipPlan[] = [
     id: "annual",
     tier: "Annual",
     duration: "12 Months Access",
-    originalPrice: "₹13,999/-",
-    price: "₹10,999/-",
-    offerBadge: "20% Off",
+    originalPrice: "₹16,999/-",
+    price: "₹13,999/-",
+    offerBadge: "Intro Offer",
     billingNote:
-      "20% discount for the first 100 members · Valid till Jan 15th, 2027",
+      "Introductory offer for the first 100 members – limited period",
     featured: true,
     benefits: [
-      "Unrestricted year-round warehouse gym access",
+      "Unrestricted year-round studio access",
       "All Strength, Hyrox, CrossFit & HIIT zones",
       "Ongoing technique & progress reviews",
-      "Best value — save ₹3,000/- on launch offer",
+      "Best value — save ₹3,000/- on introductory offer",
     ],
   },
 ];
@@ -375,17 +374,17 @@ export const PERSONAL_TRAINING_TIERS: PersonalTrainingTier[] = [
   {
     id: "pt-3",
     frequency: "Weekly 3 Sessions",
-    price: "Starts from ₹9,999/- / month",
+    price: "Starts from ₹10,999/- / month",
   },
   {
     id: "pt-4",
     frequency: "Weekly 4 Sessions",
-    price: "Starts from ₹11,999/- / month",
+    price: "Starts from ₹12,999/- / month",
   },
   {
     id: "pt-5",
     frequency: "Weekly 5 Sessions",
-    price: "Starts from ₹14,999/- / month",
+    price: "Starts from ₹15,999/- / month",
   },
 ];
 
@@ -393,15 +392,15 @@ export const SPECIAL_PACKAGES = {
   transformation: {
     title: "Transformation Package",
     duration: "3 Months",
-    price: "₹44,999/-",
+    price: "₹49,999/-",
     description:
       "Intensive 90-day body transformation with customized workout & diet plans, dedicated 1-on-1 coaching, and measurable weekly progress tracking.",
   },
   dayPass: {
     title: "Day Pass",
     duration: "Single Day Access",
-    price: "₹449/-",
+    price: "₹499/-",
     description:
-      "Experience Bengaluru’s biggest warehouse gym on Kanakapura Main Road — full access to our 7,700 sq. ft. floor and imported equipment.",
+      "Experience Central Bengaluru’s 8,000 sq. ft. premium fitness studio — full access to our spacious training floor and imported equipment.",
   },
 } as const;

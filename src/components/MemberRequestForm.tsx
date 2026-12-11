@@ -344,7 +344,7 @@ export default function MemberRequestForm() {
     const gymId = process.env.NEXT_PUBLIC_GYM_ID?.trim();
     if (!gymId) {
       const msg =
-        "Gym registration is not configured yet (missing NEXT_PUBLIC_GYM_ID). Please call +91 77605 33112 or enquire on WhatsApp.";
+        "Gym registration is not configured yet (missing NEXT_PUBLIC_GYM_ID). Please call +91 90000 12345 or enquire on WhatsApp.";
       setApiFeedback({ type: "error", message: msg });
       setAnnouncement(msg);
       return;
@@ -496,8 +496,8 @@ export default function MemberRequestForm() {
         START YOUR TRANSFORMATION
       </h3>
       <p className="mt-2 text-sm text-[#A0A0A0]">
-        Choose to apply for a membership or book a free trial at GUHA FITNESS
-        Talaghattapura.
+        Choose to apply for a membership or book a free trial at ZEALGYM
+        Central Bengaluru.
       </p>
 
       {/* Request Type Tabs */}
