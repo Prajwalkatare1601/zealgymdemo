@@ -78,7 +78,7 @@ const jetbrainsMono = localFont({
 export const metadata: Metadata = {
   title: "GUHA FITNESS | Bengaluru — Train Hard. Stay Strong. Be Unstoppable.",
   description:
-    "GUHA FITNESS in Talaghattapura, Bengaluru. A modern strength, hypertrophy, conditioning, and personal training destination built for discipline and transformation.",
+    "GUHA FITNESS — Biggest 7,700 sq. ft. warehouse gym on Kanakapura Main Road, Talaghattapura, Bengaluru. Imported equipment, Hyrox, CrossFit, Strength & Personal Training.",
   keywords: [
     "GUHA FITNESS",
     "Gym in Talaghattapura",

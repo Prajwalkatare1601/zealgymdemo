@@ -8,7 +8,7 @@ export default function Footer() {
         <div className="flex flex-col items-start justify-between gap-8 border-b border-white/10 pb-12 lg:flex-row lg:items-end">
           <div>
             <p className="font-mono-tech mb-4 text-xs tracking-[0.28em] text-accent uppercase">
-              Built Not Born · Bengaluru
+              {BUSINESS_INFO.tagline}
             </p>
             <p className="font-display text-[clamp(3.6rem,11vw,10.5rem)] font-extrabold leading-[0.82] tracking-[-0.03em] text-white uppercase">
               GUHA <span className="text-accent">FITNESS</span>
@@ -56,13 +56,31 @@ export default function Footer() {
 
           <div className="md:col-span-3">
             <p className="font-mono-tech text-xs tracking-[0.22em] text-white uppercase">
-              Enquiries
+              Connect &amp; Timings
             </p>
-            <p className="mt-3 text-sm text-[#A0A0A0]">
-              {BUSINESS_INFO.phonePlaceholder}
+            <p className="mt-3 text-sm text-white">
+              <a
+                href={BUSINESS_INFO.phoneHref}
+                className="transition-colors hover:text-accent"
+              >
+                {BUSINESS_INFO.phoneDisplay}
+              </a>
             </p>
             <p className="mt-1 text-sm text-[#A0A0A0]">
-              {BUSINESS_INFO.hoursPlaceholder}
+              <a
+                href={BUSINESS_INFO.instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-colors hover:text-accent"
+              >
+                {BUSINESS_INFO.instagramHandle}
+              </a>
+            </p>
+            <p className="mt-3 text-xs text-[#A0A0A0]">
+              {BUSINESS_INFO.timings.weekdays}
+            </p>
+            <p className="mt-0.5 text-xs text-[#A0A0A0]">
+              {BUSINESS_INFO.timings.sunday}
             </p>
           </div>
         </div>
@@ -73,8 +91,8 @@ export default function Footer() {
             reserved.
           </p>
           <p className="font-mono-tech text-[0.65rem] tracking-wider uppercase">
-            Demo stats, trainers, rates &amp; stock visuals are placeholders
-            until verified.
+            Coach profiles &amp; stock visuals are placeholders until studio
+            shoot.
           </p>
         </div>
       </div>

@@ -5,7 +5,7 @@ import Image from "next/image";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { ArrowUpRight } from "lucide-react";
-import { ABOUT_PLACEHOLDER_STATS, BUSINESS_INFO } from "@/lib/gym-data";
+import { BUSINESS_INFO, GYM_STATS } from "@/lib/gym-data";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -32,7 +32,6 @@ export default function AboutSection() {
           },
         });
 
-        // Subtle image parallax inside editorial frame
         if (imageWrapRef.current) {
           gsap.fromTo(
             imageWrapRef.current,
@@ -50,13 +49,13 @@ export default function AboutSection() {
           );
         }
 
-        // Animated numerical highlight counters
         const counters =
           sectionRef.current?.querySelectorAll<HTMLElement>("[data-target]") ??
           [];
         counters.forEach((el) => {
           const target = Number(el.dataset.target || 0);
           const suffix = el.dataset.suffix || "";
+          const formatComma = el.dataset.comma === "true";
           const padTwo = target < 10;
           const obj = { val: 0 };
 
@@ -71,9 +70,11 @@ export default function AboutSection() {
             },
             onUpdate: () => {
               const rounded = Math.round(obj.val);
-              const formatted = padTwo
-                ? String(rounded).padStart(2, "0")
-                : String(rounded);
+              const formatted = formatComma
+                ? rounded.toLocaleString("en-IN")
+                : padTwo
+                  ? String(rounded).padStart(2, "0")
+                  : String(rounded);
               el.textContent = `${formatted}${suffix}`;
             },
           });
@@ -96,17 +97,17 @@ export default function AboutSection() {
     >
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         {/* Eyebrow */}
-        <div className="about-reveal mb-8 flex items-center justify-between border-b border-white/10 pb-5">
+        <div className="about-reveal mb-8 flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-5">
           <p className="font-mono-tech text-xs tracking-[0.28em] text-accent uppercase">
             02 / About Guha Fitness
           </p>
-          <p className="font-mono-tech hidden text-xs tracking-[0.22em] text-[#A0A0A0] uppercase sm:block">
-            Talaghattapura · Bengaluru
+          <p className="font-mono-tech text-xs tracking-[0.22em] text-[#A0A0A0] uppercase">
+            Biggest Warehouse Gym · Kanakapura Main Road
           </p>
         </div>
 
         <div className="grid grid-cols-1 items-start gap-14 lg:grid-cols-12 lg:gap-16">
-          {/* Left Column: Editorial Headline, Copy, Animated Placeholder Highlights */}
+          {/* Left Column: Editorial Headline, Copy, Verified Highlights */}
           <div className="lg:col-span-7">
             <h2
               id="about-heading"
@@ -120,50 +121,62 @@ export default function AboutSection() {
 
             <div className="about-reveal mt-8 max-w-2xl space-y-5 text-base leading-relaxed text-[#A0A0A0] sm:text-lg">
               <p>
-                Built for Bengaluru&apos;s driven lifters, runners, and
-                first-time movers alike,{" "}
+                Spanning{" "}
+                <strong className="font-semibold text-white">
+                  7,700 sq. ft.
+                </strong>{" "}
+                on Kanakapura Main Road in Talaghattapura,{" "}
                 <strong className="font-semibold text-white">
                   {BUSINESS_INFO.name}
                 </strong>{" "}
-                combines raw iron discipline with an inviting, architectural
-                training environment in Talaghattapura.
+                is equipped with dedicated imported machines for every major
+                muscle group, Hyrox &amp; CrossFit conditioning zones, and
+                structured coaching for real, measurable results.
               </p>
               <p>
-                Every square foot is engineered around purposeful progression —
-                unhurried coaching, precision strength equipment, dedicated
-                conditioning lanes, and an atmosphere that rewards showing up
-                every single day.
+                With{" "}
+                <strong className="font-semibold text-white">
+                  50+ members already achieving their fitness goals in just six
+                  months
+                </strong>
+                , our community thrives on expert guidance, consistency, and
+                visible progress. Your membership isn&apos;t just an
+                expense — it&apos;s an investment in your health, confidence,
+                and quality of life.
               </p>
             </div>
 
-            {/* Animated Numerical Highlights (Explicitly Marked Placeholders Until Verified) */}
+            {/* Verified Numerical Highlights */}
             <div className="about-reveal mt-12 border-t border-white/10 pt-8">
               <div className="mb-6 flex flex-wrap items-center justify-between gap-2">
                 <span className="font-mono-tech text-[0.7rem] tracking-[0.24em] text-white uppercase">
-                  Studio Benchmarks
+                  The Guha Standard
                 </span>
-                <span className="font-mono-tech border border-white/15 bg-[#151515] px-2.5 py-1 text-[0.65rem] tracking-[0.16em] text-[#A0A0A0] uppercase">
-                  Placeholder figures — verify before launch
+                <span className="font-mono-tech text-[0.65rem] tracking-[0.16em] text-accent uppercase">
+                  {BUSINESS_INFO.tagline}
                 </span>
               </div>
 
               <div className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-4 lg:gap-x-6">
-                {ABOUT_PLACEHOLDER_STATS.map((stat) => (
+                {GYM_STATS.map((stat) => (
                   <div key={stat.id} className="group">
                     <p
                       data-target={stat.targetNumber}
                       data-suffix={stat.suffix}
+                      data-comma={stat.formatComma ? "true" : "false"}
                       className="font-display text-5xl font-extrabold leading-none tracking-tight text-accent sm:text-6xl"
                     >
-                      {stat.targetNumber < 10
-                        ? `0${stat.targetNumber}${stat.suffix}`
-                        : `${stat.targetNumber}${stat.suffix}`}
+                      {stat.formatComma
+                        ? `${stat.targetNumber.toLocaleString("en-IN")}${stat.suffix}`
+                        : stat.targetNumber < 10
+                          ? `0${stat.targetNumber}${stat.suffix}`
+                          : `${stat.targetNumber}${stat.suffix}`}
                     </p>
                     <p className="mt-3 text-sm font-semibold tracking-wide text-white">
                       {stat.label}
                     </p>
                     <p className="font-mono-tech mt-1 text-[0.65rem] tracking-wider text-[#A0A0A0] uppercase">
-                      {stat.placeholderNote}
+                      {stat.sublabel}
                     </p>
                   </div>
                 ))}
@@ -176,7 +189,7 @@ export default function AboutSection() {
                 data-magnetic="true"
                 className="group inline-flex min-h-12 items-center gap-3 border border-white/25 px-7 py-3.5 text-xs font-bold tracking-[0.2em] text-white uppercase transition-all duration-300 hover:border-accent hover:bg-accent hover:text-accent-ink"
               >
-                <span>Explore Training Disciplines</span>
+                <span>Explore Training Programs</span>
                 <ArrowUpRight
                   aria-hidden="true"
                   className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
@@ -207,11 +220,10 @@ export default function AboutSection() {
               />
               <div className="absolute inset-x-0 bottom-0 p-6">
                 <p className="font-mono-tech text-[0.68rem] tracking-[0.22em] text-accent uppercase">
-                  VISL Layout · Talaghattapura
+                  7,700 Sq. Ft. · Kanakapura Main Road
                 </p>
                 <p className="mt-1 text-sm text-[#D4D4D4]">
-                  Focused training sessions designed for lasting physical and
-                  mental resilience.
+                  {BUSINESS_INFO.quote}
                 </p>
               </div>
             </div>
